@@ -210,6 +210,16 @@
     "origin": "manual"
   },
   {
+    "key": "20254K_74f7",
+    "name": "2025年春晚 4K",
+    "url": "https://svip.high24-playback.com/20250129/17159_7bca93c4/2000k/hls/mixed.m3u8",
+    "group": "春晚频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "20260827140622_905a",
     "name": "2026-08-27 14:06:22",
     "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd",
@@ -233,6 +243,16 @@
     "key": "Arirang_4034",
     "name": "Arirang",
     "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8",
+    "group": "国际频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "BloombergAsia_30d2",
+    "name": "Bloomberg Asia",
+    "url": "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8",
     "group": "国际频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -5350,6 +5370,16 @@
     "origin": "manual"
   },
   {
+    "key": "cdn8163189xyz_02f2",
+    "name": "龙华卡通",
+    "url": "https://cdn8.163189.xyz/live/lhkt/stream.m3u8",
+    "group": "港澳台频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "cdn8163189xyz_74d5",
     "name": "龙华戏剧",
     "url": "https://cdn8.163189.xyz/live/lhxj/stream.m3u8",
@@ -5373,6 +5403,16 @@
     "key": "cdn8163189xyz_9e12",
     "name": "龙华洋片",
     "url": "https://cdn8.163189.xyz/live/lhyp/stream.m3u8",
+    "group": "港澳台频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "cdn8163189xyz_8eba",
+    "name": "龙华电影",
+    "url": "https://cdn8.163189.xyz/live/lhdy/stream.m3u8",
     "group": "港澳台频道",
     "logo": "",
     "added_at": "2026-11-27",
