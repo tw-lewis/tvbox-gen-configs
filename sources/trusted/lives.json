@@ -640,16 +640,6 @@
     "origin": "manual"
   },
   {
-    "key": "CCTV5_941e",
-    "name": "CCTV-5",
-    "url": "http://107.150.60.122/live/cctv5hd.m3u8",
-    "group": "📺央视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "CCTV5_ed0b",
     "name": "CCTV-5",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
@@ -823,16 +813,6 @@
     "key": "CETV3_4b23",
     "name": "CETV-3",
     "url": "http://198.204.228.26/live/cetv3.m3u8",
-    "group": "📺央视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "CETV3_a779",
-    "name": "CETV-3",
-    "url": "http://107.150.60.122/live/cetv3.m3u8",
     "group": "📺央视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -3070,16 +3050,6 @@
     "origin": "manual"
   },
   {
-    "key": "1124610520_8f8f",
-    "name": "新闻咨询",
-    "url": "http://112.46.105.20:8009/hls/18/index.m3u8",
-    "group": "☘️陕西频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "m3u8channelyunxy_2c71",
     "name": "新闻综合",
     "url": "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8",
@@ -4410,26 +4380,6 @@
     "origin": "manual"
   },
   {
-    "key": "1124610520_6d44",
-    "name": "西安新闻",
-    "url": "http://112.46.105.20:8009/hls/28/index.m3u8",
-    "group": "☘️陕西频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "1124610520_4ab3",
-    "name": "西安都市",
-    "url": "http://112.46.105.20:8009/hls/29/index.m3u8",
-    "group": "☘️陕西频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "playkankanliveco_3618",
     "name": "西峰综合",
     "url": "https://play.kankanlive.com/live/1683944827526991.m3u8",
@@ -4890,16 +4840,6 @@
     "origin": "manual"
   },
   {
-    "key": "1124610520_6010",
-    "name": "都市青春",
-    "url": "http://112.46.105.20:8009/hls/19/index.m3u8",
-    "group": "☘️陕西频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "10715060122_3b5a",
     "name": "重庆卫视",
     "url": "http://107.150.60.122/live/cqwshd.m3u8",
@@ -5057,26 +4997,6 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "1124610520_d70b",
-    "name": "陕西秦腔",
-    "url": "http://112.46.105.20:8009/hls/22/index.m3u8",
-    "group": "☘️陕西频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "1124610520_fc25",
-    "name": "陕西银龄",
-    "url": "http://112.46.105.20:8009/hls/20/index.m3u8",
-    "group": "☘️陕西频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
     "origin": "manual"
   },
   {
