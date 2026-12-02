@@ -12,7 +12,7 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ziyuanzu-cms",
     "origin": "upstream:ziyuanzu-cms"
   },
@@ -51,9 +51,9 @@
     "origin": "manual"
   },
   {
-    "key": "ikunzy-com",
-    "name": "iKun",
-    "api": "https://ikunzyapi.com/api.php/provide/vod",
+    "key": "lbapi9com_3831",
+    "name": "乐播",
+    "api": "https://lbapi9.com/api.php/provide/vod",
     "type": 1,
     "searchable": 1,
     "quickSearch": 1,
@@ -63,9 +63,9 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
-    "note": "auto sync from ouonnki-full-noadult",
-    "origin": "upstream:ouonnki-full-noadult"
+    "added_at": "2026-12-02",
+    "note": "auto sync from ziyuanzu-cms",
+    "origin": "upstream:ziyuanzu-cms"
   },
   {
     "key": "1080zyk4-com",
@@ -80,7 +80,7 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ouonnki-full-noadult",
     "origin": "upstream:ouonnki-full-noadult"
   },
@@ -102,6 +102,23 @@
     "origin": "manual"
   },
   {
+    "key": "apiguangsuapicom_fb3a",
+    "name": "光速",
+    "api": "https://api.guangsuapi.com/api.php/provide/vod",
+    "type": 1,
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "tags": [
+      "点播",
+      "综合"
+    ],
+    "added_at": "2026-12-02",
+    "note": "auto sync from ziyuanzu-cms",
+    "origin": "upstream:ziyuanzu-cms"
+  },
+  {
     "key": "www-ryzyw-com",
     "name": "如意",
     "api": "https://cj.rycjapi.com/api.php/provide/vod",
@@ -114,9 +131,26 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ouonnki-full-noadult",
     "origin": "upstream:ouonnki-full-noadult"
+  },
+  {
+    "key": "apixiaojizylive_69c4",
+    "name": "小鸡",
+    "api": "https://api.xiaojizy.live/provide/vod",
+    "type": 1,
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "tags": [
+      "点播",
+      "综合"
+    ],
+    "added_at": "2026-12-02",
+    "note": "auto sync from ziyuanzu-cms",
+    "origin": "upstream:ziyuanzu-cms"
   },
   {
     "key": "jipinvip1com_a4a7",
@@ -134,23 +168,6 @@
     "added_at": "2026-11-27",
     "note": "auto sync from ziyuanzu-cms",
     "origin": "manual"
-  },
-  {
-    "key": "wujinzy-me",
-    "name": "无尽",
-    "api": "https://api.wujinapi.me/api.php/provide/vod",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "tags": [
-      "点播",
-      "综合"
-    ],
-    "added_at": "2026-12-01",
-    "note": "auto sync from ouonnki-full-noadult",
-    "origin": "upstream:ouonnki-full-noadult"
   },
   {
     "key": "wujinzy_me",
@@ -187,9 +204,9 @@
     "origin": "manual"
   },
   {
-    "key": "bfzy-tv",
-    "name": "暴风",
-    "api": "https://bfzyapi.com/api.php/provide/vod",
+    "key": "zuida-xyz",
+    "name": "最大",
+    "api": "https://api.zuidapi.com/api.php/provide/vod",
     "type": 1,
     "searchable": 1,
     "quickSearch": 1,
@@ -199,9 +216,9 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-11-27",
     "note": "auto sync from ouonnki-full-noadult",
-    "origin": "upstream:ouonnki-full-noadult"
+    "origin": "manual"
   },
   {
     "key": "zuidazy-co",
@@ -216,7 +233,7 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ouonnki-full-noadult",
     "origin": "upstream:ouonnki-full-noadult"
   },
@@ -238,6 +255,23 @@
     "origin": "manual"
   },
   {
+    "key": "jszyapicom_e314",
+    "name": "极速",
+    "api": "https://jszyapi.com/api.php/provide/vod",
+    "type": 1,
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": "",
+    "tags": [
+      "点播",
+      "综合"
+    ],
+    "added_at": "2026-12-02",
+    "note": "auto sync from ziyuanzu-cms",
+    "origin": "upstream:ziyuanzu-cms"
+  },
+  {
     "key": "thzy1me_4d7f",
     "name": "桃花",
     "api": "https://thzy1.me/api.php/provide/vod",
@@ -250,7 +284,7 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ziyuanzu-cms",
     "origin": "upstream:ziyuanzu-cms"
   },
@@ -323,9 +357,9 @@
     "origin": "manual"
   },
   {
-    "key": "dyttzyapi-com",
-    "name": "电影天堂",
-    "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+    "key": "fqzyme_c0d4",
+    "name": "番茄",
+    "api": "https://fqzy.me/api.php/provide/vod",
     "type": 1,
     "searchable": 1,
     "quickSearch": 1,
@@ -335,14 +369,14 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
-    "note": "auto sync from ouonnki-full-noadult",
-    "origin": "upstream:ouonnki-full-noadult"
+    "added_at": "2026-11-27",
+    "note": "auto sync from ziyuanzu-cms",
+    "origin": "manual"
   },
   {
-    "key": "fqzyme_c0d4",
-    "name": "番茄",
-    "api": "https://fqzy.me/api.php/provide/vod",
+    "key": "apiapibdzycom_38e1",
+    "name": "百度云",
+    "api": "https://api.apibdzy.com/api.php/provide/vod",
     "type": 1,
     "searchable": 1,
     "quickSearch": 1,
@@ -369,7 +403,7 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ziyuanzu-cms",
     "origin": "upstream:ziyuanzu-cms"
   },
@@ -389,23 +423,6 @@
     "added_at": "2026-11-27",
     "note": "from tw-lewis/TVbox-Configs trusted seed",
     "origin": "manual"
-  },
-  {
-    "key": "www-hongniuzy-com",
-    "name": "红牛",
-    "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "tags": [
-      "点播",
-      "综合"
-    ],
-    "added_at": "2026-12-01",
-    "note": "auto sync from ouonnki-full-noadult",
-    "origin": "upstream:ouonnki-full-noadult"
   },
   {
     "key": "huyazynet_61b6",
@@ -454,26 +471,9 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ziyuanzu-cms",
     "origin": "upstream:ziyuanzu-cms"
-  },
-  {
-    "key": "haohuazycom_6b1e",
-    "name": "豪华",
-    "api": "https://haohuazy.com/api.php/provide/vod",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "tags": [
-      "点播",
-      "综合"
-    ],
-    "added_at": "2026-11-27",
-    "note": "auto sync from ziyuanzu-cms",
-    "origin": "manual"
   },
   {
     "key": "www-haohuazy-com",
@@ -527,23 +527,6 @@
     "origin": "manual"
   },
   {
-    "key": "lzizy-net",
-    "name": "量子影视",
-    "api": "https://cj.lziapi.com/api.php/provide/vod",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "tags": [
-      "点播",
-      "综合"
-    ],
-    "added_at": "2026-12-01",
-    "note": "auto sync from ouonnki-full-noadult",
-    "origin": "upstream:ouonnki-full-noadult"
-  },
-  {
     "key": "jyzyapicom_ddff",
     "name": "金鹰",
     "api": "https://jyzyapi.com/provide/vod",
@@ -578,23 +561,6 @@
     "origin": "manual"
   },
   {
-    "key": "ffzyapi-com",
-    "name": "非凡",
-    "api": "https://api.ffzyapi.com/api.php/provide/vod",
-    "type": 1,
-    "searchable": 1,
-    "quickSearch": 1,
-    "filterable": 1,
-    "ext": "",
-    "tags": [
-      "点播",
-      "综合"
-    ],
-    "added_at": "2026-11-27",
-    "note": "auto sync from ouonnki-full-noadult",
-    "origin": "manual"
-  },
-  {
     "key": "moduzy_net",
     "name": "魔都",
     "api": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -624,7 +590,7 @@
       "点播",
       "综合"
     ],
-    "added_at": "2026-12-01",
+    "added_at": "2026-12-02",
     "note": "auto sync from ouonnki-full-noadult",
     "origin": "upstream:ouonnki-full-noadult"
   },
