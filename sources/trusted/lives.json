@@ -240,6 +240,16 @@
     "origin": "manual"
   },
   {
+    "key": "BloombergAsia_30d2",
+    "name": "Bloomberg Asia",
+    "url": "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8",
+    "group": "国际频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "CBCNews_5072",
     "name": "CBC News",
     "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276",
@@ -330,6 +340,16 @@
     "origin": "manual"
   },
   {
+    "key": "CCTV11_e6a7",
+    "name": "CCTV-11",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "CCTV12_0fe3",
     "name": "CCTV-12",
     "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
@@ -353,6 +373,16 @@
     "key": "CCTV12_b4be",
     "name": "CCTV-12",
     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "CCTV12_b664",
+    "name": "CCTV-12",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
     "group": "📺央视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -620,6 +650,16 @@
     "origin": "manual"
   },
   {
+    "key": "CCTV5_ed0b",
+    "name": "CCTV-5",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "CCTV5_4e12",
     "name": "CCTV-5+",
     "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
@@ -633,6 +673,16 @@
     "key": "CCTV5_7f82",
     "name": "CCTV-5+",
     "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "CCTV5_95b7",
+    "name": "CCTV-5+",
+    "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
     "group": "📺央视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -1830,9 +1880,29 @@
     "origin": "manual"
   },
   {
+    "key": "10715060122_c10e",
+    "name": "吉林卫视",
+    "url": "http://107.150.60.122/live/jlwshd.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "2217175154_b931",
     "name": "吉林卫视",
     "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "3875136137_1981",
+    "name": "吉林卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
     "group": "📡卫视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -3330,6 +3400,16 @@
     "origin": "manual"
   },
   {
+    "key": "3875136137_e7d5",
+    "name": "河北卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "eventpullhebtvco_0dae",
     "name": "河北卫视",
     "url": "http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8",
@@ -3347,6 +3427,26 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "10715060122_2e1c",
+    "name": "河南卫视",
+    "url": "http://107.150.60.122/live/hawshd.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "3875136137_6803",
+    "name": "河南卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
     "origin": "manual"
   },
   {
@@ -3624,16 +3724,6 @@
     "name": "海峡卫视",
     "url": "http://8.138.7.223/tv/hxws.m3u8",
     "group": "卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "rjdshipincom_513f",
-    "name": "海峡卫视",
-    "url": "http://r.jdshipin.com/WtYt3",
-    "group": "港澳代理",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
@@ -5140,9 +5230,29 @@
     "origin": "manual"
   },
   {
+    "key": "10715060122_2811",
+    "name": "黑龙江卫视",
+    "url": "http://107.150.60.122/live/hljwshd.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "12076248139_3b49",
     "name": "黑龙江卫视",
     "url": "http://120.76.248.139/live/bfgd/4200000095.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "3875136137_f0cd",
+    "name": "黑龙江卫视",
+    "url": "http://38.75.136.137:98/gslb/dsdqpub/hljwshd.m3u8?auth=testpub",
     "group": "📡卫视频道",
     "logo": "",
     "added_at": "2026-11-27",
