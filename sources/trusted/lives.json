@@ -2360,16 +2360,6 @@
     "origin": "manual"
   },
   {
-    "key": "lbyzztfelivesxmt_5f13",
-    "name": "定襄综合",
-    "url": "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd",
-    "group": "☘️山西频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "livemetshoptop_5461",
     "name": "寻秦记",
     "url": "https://live.metshop.top/huya/30080146",
@@ -3873,6 +3863,16 @@
     "key": "hzcm-livemediahu_2d13",
     "name": "湖州文化娱乐",
     "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
+    "group": "☘️浙江频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "hzcm-livemediahu_8678",
+    "name": "湖州新闻综合",
+    "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
     "group": "☘️浙江频道",
     "logo": "",
     "added_at": "2026-11-27",
