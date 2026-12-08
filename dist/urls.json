@@ -19,6 +19,10 @@
     {
       "name": "王小二",
       "url": "https://9280.kstore.space/wex.json"
+    },
+    {
+      "name": "高天流云",
+      "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json"
     }
   ]
 }
