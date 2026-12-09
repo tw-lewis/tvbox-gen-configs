@@ -45,6 +45,7 @@ CGTN英语,https://0472.org/hls/cgtn.m3u8
 广德生活,https://live.gdtv.ah.cn/live/newsTV.m3u8
 ☘️山西频道,#genre#
 太谷新闻综合,https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0
+定襄综合,http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd
 ☘️广东频道,#genre#
 东莞新闻综合,https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8
 大湾区卫视,http://107.150.60.122/live/nfws.m3u8
