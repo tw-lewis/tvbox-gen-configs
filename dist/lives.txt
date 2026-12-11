@@ -1,5 +1,6 @@
 4K频道,#genre#
 东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+南国都市4K,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 河北卫视,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
@@ -50,6 +51,7 @@ CGTN英语,https://0472.org/hls/cgtn.m3u8
 大湾区卫视,http://107.150.60.122/live/nfws.m3u8
 大湾区卫视,http://198.204.228.26/live/nfws.m3u8
 大湾区卫视,http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub
+广东体育,http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub
 广东体育,http://cdn2.163189.xyz/live/gdty/stream.m3u8
 广东新闻,http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
 广东民生,http://38.75.136.137:98/gslb/dsdqpub/gdgg.m3u8?auth=testpub
@@ -57,7 +59,9 @@ CGTN英语,https://0472.org/hls/cgtn.m3u8
 广东珠江,http://38.75.136.137:98/gslb/dsdqpub/gdzj.m3u8?auth=testpub
 广东珠江,http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub
 广东珠江,http://cdn2.163189.xyz/live/gdzj/stream.m3u8
+广州新闻,http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
 广州竞赛,http://8.138.7.223/tv/gzjs.m3u8
+广州综合,https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488
 ☘️广西频道,#genre#
 南宁影视娱乐,http://hls.nntv.cn/nnlive/YSYL_244.m3u8
 广西国际,http://107.150.60.122/live/gxgj.m3u8
@@ -74,8 +78,14 @@ CGTN英语,https://0472.org/hls/cgtn.m3u8
 苏州生活资讯,https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
 苏州社会经济,https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
 ☘️河北频道,#genre#
+昌黎综合,https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
 河北经济,http://1.94.31.214/php/hebei.php?id=jjsh
+邢台生活,https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
+邢台综合,http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
+邯郸公共频道,https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8
+邯郸科技教育,https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 ☘️河南频道,#genre#
+梨园,https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
 河南都市,http://1.94.31.214/php/hntv.php?id=hnds
 ☘️浙江频道,#genre#
 东阳影视生活,http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8
@@ -101,6 +111,10 @@ CGTN英语,https://0472.org/hls/cgtn.m3u8
 浙江经济生活,https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 浙江经视,http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8
 浙江钱江,https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?
+海宁新闻综合,https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8
+湖州公共民生,http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
+湖州文化娱乐,http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
+湖州新闻综合,http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
 缙云新闻综合,http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8
 萧山综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
 象山综合,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8
@@ -162,6 +176,7 @@ CGTN英语,https://0472.org/hls/cgtn.m3u8
 哆啦A梦,https://live.metshop.top/huya/11601963
 喜羊羊与灰太狼,https://live.metshop.top/huya/23865080
 海绵宝宝,https://live.metshop.top/douyu/3949681
+灌篮高手,https://live.metshop.top/yy/1382735626
 猫和老鼠,https://live.metshop.top/huya/11352879
 精灵宝可梦,https://live.metshop.top/huya/23749096
 韩国EBS少儿,http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
@@ -199,6 +214,7 @@ WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 创世纪,https://live.metshop.top/huya/29465852
 大唐双龙传,https://live.metshop.top/huya/29465850
 大时代,https://live.metshop.top/huya/23865161
+天龙八部,https://live.metshop.top/yy/1351814644
 妙手仁心,https://live.metshop.top/huya/29465853
 寻秦记,https://live.metshop.top/huya/30080146
 封神榜,https://live.metshop.top/huya/29465849
@@ -212,6 +228,7 @@ WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 神雕侠侣,http://live.metshop.top/yy/1351762426
 笑看风云,https://live.metshop.top/huya/29465858
 西游记2,https://live.metshop.top/huya/29465859
+谈判专家,https://live.metshop.top/yy/1382735560
 野蛮亲家,https://live.metshop.top/huya/23863796
 金枝欲孽,https://live.metshop.top/huya/29465847
 鉴证实录,https://live.metshop.top/huya/23903183
@@ -250,10 +267,15 @@ CCTV-6电影,http://8.138.7.223/tv/1905.php?id=LIVE3YPYZ30E7V1R0
 2018年春晚,https://alimov2.a.kwimgs.com/upic/2023/01/06/16/BMjAyMzAxMDYxNjMxMTRfNDAzMDAxOTlfOTI4OTY2ODE2MTBfMF8z_b_B11a778e34390a21de42d407e94f45b91.mp4
 2024年春晚,https://p2.bdstatic.com/rtmp.liveshow.lss-user.baidubce.com/live/stream_bduid_6488563992_8982723413/merged_1707497046297_88536_25144_41936.m3u8
 港澳代理,#genre#
+TVB Plus,http://r.jdshipin.com/ndGgS
+南国都市,http://r.jdshipin.com/nWaZO
 广东体育,http://r.jdshipin.com/LiYdg
 广东珠江,http://r.jdshipin.com/sE5vO
+广州综合,http://r.jdshipin.com/iR6Gq
+广州综合,http://r.jdshipin.com/snhya
 明珠台,http://r.jdshipin.com/jUx8K
 海峡卫视,http://r.jdshipin.com/WtYt3
+翡翠台,http://r.jdshipin.com/62WM7
 港澳台频道,#genre#
 HOY78,http://cdn.163189.xyz/live/hoy/stream.m3u8
 NOW NEWS,http://cdn.163189.xyz/163189/now
@@ -284,6 +306,7 @@ NOW NEWS,http://cdn.163189.xyz/163189/now
 与凤行,https://live.metshop.top/huya/26355866
 乌龙闯情关,https://live.metshop.top/huya/26355767
 亮剑,https://live.metshop.top/huya/30080238
+仙剑奇侠传,https://live.metshop.top/yy/1382749903
 伪装者,https://live.metshop.top/yy/1354936244
 倚天屠龙记,https://live.metshop.top/huya/11342403
 唐诡之西行,https://live.metshop.top/huya/26355763
@@ -293,6 +316,7 @@ NOW NEWS,http://cdn.163189.xyz/163189/now
 如懿传,https://live.metshop.top/huya/29465868
 少年包青天第一部,https://live.metshop.top/huya/11352958
 少年包青天第一部,https://live.metshop.top/yy/1356043677
+少年包青天第三部,https://live.metshop.top/yy/1382736814
 少年包青天第二部,https://live.metshop.top/huya/11342425
 庆余年,https://live.metshop.top/huya/11352960
 康熙微服私访记,https://live.metshop.top/huya/11342418
@@ -315,6 +339,7 @@ NOW NEWS,http://cdn.163189.xyz/163189/now
 狂飙,https://live.metshop.top/yy/1355142167
 玫瑰的故事,https://live.metshop.top/huya/23865142
 知否知否,https://live.metshop.top/yy/21881901
+神探狄仁杰第一部,https://live.metshop.top/yy/1354930934
 神探狄仁杰第三部,https://live.metshop.top/douyu/6027991
 神探狄仁杰第二部,https://live.metshop.top/douyu/12655359
 神雕侠侣,https://live.metshop.top/huya/11352964
@@ -325,6 +350,7 @@ NOW NEWS,http://cdn.163189.xyz/163189/now
 西游记续集,https://live.metshop.top/douyu/3113309
 铁齿铜牙纪晓岚,https://live.metshop.top/huya/11342396
 陈情令,https://live.metshop.top/huya/29465862
+隋唐英雄传,https://live.metshop.top/yy/1352475619
 雪豹,https://live.metshop.top/huya/29580970
 鬼吹灯之云南虫谷,https://live.metshop.top/huya/11352898
 鬼吹灯之怒晴湘西,https://live.metshop.top/huya/11602075
@@ -340,6 +366,7 @@ NOW NEWS,http://cdn.163189.xyz/163189/now
 怪兽电影,https://live.metshop.top/huya/21059577
 成龙电影,https://live.metshop.top/huya/11342386
 战争电影,https://live.metshop.top/huya/21059574
+末日电影合集,https://live.metshop.top/yy/1354889019
 李连杰电影,https://live.metshop.top/huya/11342390
 林正英电影,https://live.metshop.top/huya/11342421
 枪战电影,https://live.metshop.top/huya/21059579
@@ -407,6 +434,7 @@ CHC家庭影院,http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
 云南卫视,http://120.76.248.139/live/bfgd/4200000482.m3u8
 云南卫视,http://192.151.150.154/live/ynwshd.m3u8
 内蒙古卫视,http://107.150.60.122/live/nmgws.m3u8
+内蒙古卫视,http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
 北京卫视,http://104.152.209.49:8181/720p/bjws.m3u8
 北京卫视,http://107.150.60.122/live/bjwshd.m3u8
 北京卫视,http://120.76.248.139/live/bfgd/4200000083.m3u8
@@ -441,7 +469,6 @@ CHC家庭影院,http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
 新疆卫视,http://107.150.60.122/live/xjws.m3u8
 新疆卫视,http://198.204.228.26/live/xjws.m3u8
 新疆卫视,http://38.75.136.137:98/gslb/dsdqpub/xjws.m3u8?auth=testpub
-江苏卫视,http://104.152.209.49:8181/720p/jsws.m3u8
 江苏卫视,http://107.150.60.122/live/jswshd.m3u8
 江苏卫视,http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009
 江苏卫视,http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
@@ -528,7 +555,6 @@ CCTV-4,http://74.91.26.218:82/live/cctv4hd.m3u8
 CCTV-5,http://107.150.60.122/live/cctv5hd.m3u8
 CCTV-5,http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
 CCTV-5+,http://120.76.248.139/live/bfgd/4200000246.m3u8
-CCTV-5+,http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-5+,http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009
 CCTV-6,http://198.204.228.26/live/cctv6hd.m3u8
 CCTV-6,http://198.204.240.250:82/live/cctv6.m3u8
