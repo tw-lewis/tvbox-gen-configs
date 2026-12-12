@@ -680,6 +680,16 @@
     "origin": "manual"
   },
   {
+    "key": "CCTV5_95b7",
+    "name": "CCTV-5+",
+    "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "CCTV6_451e",
     "name": "CCTV-6",
     "url": "http://198.204.228.26/live/cctv6hd.m3u8",
@@ -3280,6 +3290,16 @@
     "origin": "manual"
   },
   {
+    "key": "10415220949_f14b",
+    "name": "江苏卫视",
+    "url": "http://104.152.209.49:8181/720p/jsws.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "10715060122_d6fa",
     "name": "江苏卫视",
     "url": "http://107.150.60.122/live/jswshd.m3u8",
@@ -4934,6 +4954,16 @@
     "name": "铁齿铜牙纪晓岚",
     "url": "https://live.metshop.top/huya/11342396",
     "group": "电视剧频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "tpcx3322net_bd28",
+    "name": "长影频道",
+    "url": "http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8",
+    "group": "☘️陕西频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
