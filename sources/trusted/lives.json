@@ -240,16 +240,6 @@
     "origin": "manual"
   },
   {
-    "key": "BloombergAsia_30d2",
-    "name": "Bloomberg Asia",
-    "url": "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8",
-    "group": "国际频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "CBCNews_5072",
     "name": "CBC News",
     "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276",
@@ -673,6 +663,16 @@
     "key": "CCTV5_7f82",
     "name": "CCTV-5+",
     "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "CCTV5_95b7",
+    "name": "CCTV-5+",
+    "url": "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
     "group": "📺央视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -1670,16 +1670,6 @@
     "origin": "manual"
   },
   {
-    "key": "10415220949_66b0",
-    "name": "北京卫视",
-    "url": "http://104.152.209.49:8181/720p/bjws.m3u8",
-    "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "10715060122_88b1",
     "name": "北京卫视",
     "url": "http://107.150.60.122/live/bjwshd.m3u8",
@@ -2460,16 +2450,6 @@
     "origin": "manual"
   },
   {
-    "key": "3875136137_cd1b",
-    "name": "广东体育",
-    "url": "http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub",
-    "group": "☘️广东频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "cdn2163189xyz_6253",
     "name": "广东体育",
     "url": "http://cdn2.163189.xyz/live/gdty/stream.m3u8",
@@ -3200,16 +3180,6 @@
     "origin": "manual"
   },
   {
-    "key": "hiliumydsme_9f34",
-    "name": "武汉文体",
-    "url": "http://www.hiliu.myds.me:18088/rtp/239.69.1.147:10518",
-    "group": "☘️湖北频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "173208234146_ad08",
     "name": "水浒传",
     "url": "http://173.208.234.146/live/vlshz.m3u8",
@@ -3247,16 +3217,6 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "10415220949_f14b",
-    "name": "江苏卫视",
-    "url": "http://104.152.209.49:8181/720p/jsws.m3u8",
-    "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
     "origin": "manual"
   },
   {
@@ -3303,16 +3263,6 @@
     "key": "10715060122_b809",
     "name": "江西卫视",
     "url": "http://107.150.60.122/live/jxwshd.m3u8",
-    "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "112275218_309e",
-    "name": "江西卫视",
-    "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
     "group": "📡卫视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -4410,16 +4360,6 @@
     "origin": "manual"
   },
   {
-    "key": "112275218_8042",
-    "name": "西藏卫视",
-    "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "12076248139_dece",
     "name": "西藏卫视",
     "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8",
@@ -4894,16 +4834,6 @@
     "name": "铁齿铜牙纪晓岚",
     "url": "https://live.metshop.top/huya/11342396",
     "group": "电视剧频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "tpcx3322net_bd28",
-    "name": "长影频道",
-    "url": "http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8",
-    "group": "☘️陕西频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
