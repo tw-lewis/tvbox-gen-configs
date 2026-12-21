@@ -1490,6 +1490,16 @@
     "origin": "manual"
   },
   {
+    "key": "livemetshoptop_43f6",
+    "name": "仙剑奇侠传",
+    "url": "https://live.metshop.top/yy/1382749903",
+    "group": "电视剧频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "12076248139_9d86",
     "name": "优优宝贝",
     "url": "http://120.76.248.139/live/bfgd/4200000153.m3u8",
@@ -1540,6 +1550,16 @@
     "origin": "manual"
   },
   {
+    "key": "jsmov2ayximgscom_506f",
+    "name": "倩女幽魂妖魔道",
+    "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5232901391302199073_hlsb.m3u8",
+    "group": "点播电影",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "3875136137_4f86",
     "name": "兵器科技",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
@@ -1567,6 +1587,16 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "play1-qknmtvcn_35b4",
+    "name": "内蒙古卫视",
+    "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
     "origin": "manual"
   },
   {
@@ -1650,6 +1680,16 @@
     "origin": "manual"
   },
   {
+    "key": "10415220949_66b0",
+    "name": "北京卫视",
+    "url": "http://104.152.209.49:8181/720p/bjws.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "10715060122_88b1",
     "name": "北京卫视",
     "url": "http://107.150.60.122/live/bjwshd.m3u8",
@@ -1697,6 +1737,26 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "rjdshipincom_4749",
+    "name": "南国都市",
+    "url": "http://r.jdshipin.com/nWaZO",
+    "group": "港澳代理",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "4K_fc66",
+    "name": "南国都市4K",
+    "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
+    "group": "4K频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
     "origin": "manual"
   },
   {
@@ -2120,6 +2180,16 @@
     "origin": "manual"
   },
   {
+    "key": "livemetshoptop_0067",
+    "name": "天龙八部",
+    "url": "https://live.metshop.top/yy/1351814644",
+    "group": "埋堆堆频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "livemetshoptop_c23a",
     "name": "天龙八部",
     "url": "https://live.metshop.top/huya/20985816",
@@ -2284,6 +2354,16 @@
     "name": "射雕英雄传",
     "url": "https://live.metshop.top/huya/23824164",
     "group": "埋堆堆频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "livemetshoptop_631c",
+    "name": "少年包青天第一部",
+    "url": "https://live.metshop.top/yy/1356043677",
+    "group": "电视剧频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
@@ -2530,6 +2610,16 @@
     "origin": "manual"
   },
   {
+    "key": "tencentplaygztvc_7adb",
+    "name": "广州新闻",
+    "url": "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3",
+    "group": "☘️广东频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "81387223_546e",
     "name": "广州竞赛",
     "url": "http://8.138.7.223/tv/gzjs.m3u8",
@@ -2537,6 +2627,36 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "rjdshipincom_4758",
+    "name": "广州综合",
+    "url": "http://r.jdshipin.com/snhya",
+    "group": "港澳代理",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "rjdshipincom_c33e",
+    "name": "广州综合",
+    "url": "http://r.jdshipin.com/iR6Gq",
+    "group": "港澳代理",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "tencentplaygztvc_f758",
+    "name": "广州综合",
+    "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
+    "group": "☘️广东频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
     "origin": "manual"
   },
   {
@@ -2890,6 +3010,16 @@
     "origin": "manual"
   },
   {
+    "key": "livemetshoptop_a014",
+    "name": "新白娘子传奇",
+    "url": "https://live.metshop.top/yy/1354490667",
+    "group": "电视剧频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "HD_48ed",
     "name": "新视觉HD",
     "url": "http://120.76.248.139/live/bfgd/4200000249.m3u8",
@@ -2914,6 +3044,16 @@
     "name": "无心法师",
     "url": "https://live.metshop.top/huya/30080233",
     "group": "埋堆堆频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "jwcdnqxhebyuncom_3f72",
+    "name": "昌黎综合",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8",
+    "group": "☘️河北频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
@@ -2947,6 +3087,16 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "livemetshoptop_a8f8",
+    "name": "末日电影合集",
+    "url": "https://live.metshop.top/yy/1354889019",
+    "group": "虎牙影视",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
     "origin": "manual"
   },
   {
@@ -3000,10 +3150,30 @@
     "origin": "manual"
   },
   {
+    "key": "dxtxhntvtv_d3d6",
+    "name": "梨园",
+    "url": "https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549",
+    "group": "☘️河南频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "livemetshoptop_8363",
     "name": "楚汉骄雄",
     "url": "https://live.metshop.top/huya/29465854",
     "group": "埋堆堆频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "livemetshoptop_2a46",
+    "name": "欢乐颂",
+    "url": "https://live.metshop.top/yy/1382735624",
+    "group": "电视剧频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
@@ -3107,6 +3277,16 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "4K_cd37",
+    "name": "江苏卫视4K",
+    "url": "http://8.138.7.223/tv/jsws4k.php",
+    "group": "4K频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
     "origin": "manual"
   },
   {
@@ -3480,6 +3660,16 @@
     "origin": "manual"
   },
   {
+    "key": "p2hsvzancom_cb14",
+    "name": "海宁新闻综合",
+    "url": "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8",
+    "group": "☘️浙江频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "81387223_2d7d",
     "name": "海峡卫视",
     "url": "http://8.138.7.223/tv/hxws.m3u8",
@@ -3700,6 +3890,16 @@
     "origin": "manual"
   },
   {
+    "key": "livemetshoptop_3bda",
+    "name": "父母爱情",
+    "url": "https://live.metshop.top/yy/1354926650",
+    "group": "电视剧频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "livemetshoptop_81cf",
     "name": "特种兵之火凤凰",
     "url": "https://live.metshop.top/huya/29982636",
@@ -3870,6 +4070,16 @@
     "origin": "manual"
   },
   {
+    "key": "livemetshoptop_4d6d",
+    "name": "神探狄仁杰第一部",
+    "url": "https://live.metshop.top/yy/1354930934",
+    "group": "电视剧频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "livemetshoptop_685b",
     "name": "神探狄仁杰第三部",
     "url": "https://live.metshop.top/douyu/6027991",
@@ -3884,6 +4094,16 @@
     "name": "神探狄仁杰第二部",
     "url": "https://live.metshop.top/douyu/12655359",
     "group": "电视剧频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "livemetshoptop_9313",
+    "name": "神雕侠侣",
+    "url": "http://live.metshop.top/yy/1351762426",
+    "group": "埋堆堆频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
@@ -4210,6 +4430,16 @@
     "origin": "manual"
   },
   {
+    "key": "livemetshoptop_b513",
+    "name": "谈判专家",
+    "url": "https://live.metshop.top/yy/1382735560",
+    "group": "埋堆堆频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "livemetshoptop_0a2b",
     "name": "谍战电影",
     "url": "https://live.metshop.top/huya/21059585",
@@ -4510,6 +4740,46 @@
     "origin": "manual"
   },
   {
+    "key": "jwcdnqxhebyuncom_ee1d",
+    "name": "邢台生活",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8",
+    "group": "☘️河北频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "jwplayhebyuncomc_e79f",
+    "name": "邢台综合",
+    "url": "http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8",
+    "group": "☘️河北频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "jwcdnqxhebyuncom_6909",
+    "name": "邯郸公共频道",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/hdgg/1500k/tzwj_video.m3u8",
+    "group": "☘️河北频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "jwcdnqxhebyuncom_8945",
+    "name": "邯郸科技教育",
+    "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8",
+    "group": "☘️河北频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "3875136137_5266",
     "name": "都市剧场",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub",
@@ -4677,6 +4947,16 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "livemetshoptop_3058",
+    "name": "隋唐英雄传",
+    "url": "https://live.metshop.top/yy/1352475619",
+    "group": "电视剧频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
     "origin": "manual"
   },
   {
