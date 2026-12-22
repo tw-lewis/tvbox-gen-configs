@@ -1550,16 +1550,6 @@
     "origin": "manual"
   },
   {
-    "key": "jsmov2ayximgscom_506f",
-    "name": "倩女幽魂妖魔道",
-    "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5232901391302199073_hlsb.m3u8",
-    "group": "点播电影",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "3875136137_4f86",
     "name": "兵器科技",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
@@ -1677,16 +1667,6 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "10415220949_66b0",
-    "name": "北京卫视",
-    "url": "http://104.152.209.49:8181/720p/bjws.m3u8",
-    "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
     "origin": "manual"
   },
   {
@@ -1914,56 +1894,6 @@
     "name": "哆啦A梦",
     "url": "https://live.metshop.top/huya/11601963",
     "group": "动画频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "streamhrbtvnet_b2a9",
-    "name": "哈尔滨娱乐",
-    "url": "http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild",
-    "group": "☘️黑龙江频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "streamhrbtvnet_c4cf",
-    "name": "哈尔滨影视",
-    "url": "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild",
-    "group": "☘️黑龙江频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "streamhrbtvnet_6fcf",
-    "name": "哈尔滨新闻综合",
-    "url": "http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild",
-    "group": "☘️黑龙江频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "streamhrbtvnet_233f",
-    "name": "哈尔滨生活",
-    "url": "http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild",
-    "group": "☘️黑龙江频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "streamhrbtvnet_76d2",
-    "name": "哈尔滨都市咨询",
-    "url": "http://stream.hrbtv.net/zxpd/sd/live.m3u8?zheild",
-    "group": "☘️黑龙江频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
@@ -2290,6 +2220,16 @@
     "origin": "manual"
   },
   {
+    "key": "10415220949_378a",
+    "name": "安徽卫视",
+    "url": "http://104.152.209.49:8181/720p/ahws.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "10715060122_1554",
     "name": "安徽卫视",
     "url": "http://107.150.60.122/live/ahwshd.m3u8",
@@ -2314,16 +2254,6 @@
     "name": "安徽卫视",
     "url": "http://204.12.221.218:8181/3m1080p/ahws.m3u8",
     "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "lbyzztfelivesxmt_5f13",
-    "name": "定襄综合",
-    "url": "http://lbyzztfe.live.sxmty.com/live/hls/645ff4c60e0a49f0a203abbd73dd8be9/0720e665f10f48e98c9639f4f492fb4a-1.m3u8?zshanxd",
-    "group": "☘️山西频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
@@ -3293,16 +3223,6 @@
     "key": "10715060122_b809",
     "name": "江西卫视",
     "url": "http://107.150.60.122/live/jxwshd.m3u8",
-    "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "112275218_309e",
-    "name": "江西卫视",
-    "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
     "group": "📡卫视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -4390,29 +4310,9 @@
     "origin": "manual"
   },
   {
-    "key": "livemetshoptop_68b5",
-    "name": "西游记续集",
-    "url": "https://live.metshop.top/douyu/3113309",
-    "group": "电视剧频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "10715060122_6ee7",
     "name": "西藏卫视",
     "url": "http://107.150.60.122/live/xzws.m3u8",
-    "group": "📡卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from guovin-iptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "112275218_8042",
-    "name": "西藏卫视",
-    "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0",
     "group": "📡卫视频道",
     "logo": "",
     "added_at": "2026-11-27",
