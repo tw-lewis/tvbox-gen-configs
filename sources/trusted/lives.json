@@ -1280,26 +1280,6 @@
     "origin": "manual"
   },
   {
-    "key": "bp-resource-dflb_a5fe",
-    "name": "东方卫视",
-    "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8",
-    "group": "卫视频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "4K_49d9",
-    "name": "东方卫视4K",
-    "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
-    "group": "4K频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "386472148_db7a",
     "name": "东森超视",
     "url": "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8",
@@ -1660,6 +1640,16 @@
     "origin": "manual"
   },
   {
+    "key": "10415220949_66b0",
+    "name": "北京卫视",
+    "url": "http://104.152.209.49:8181/720p/bjws.m3u8",
+    "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "10715060122_88b1",
     "name": "北京卫视",
     "url": "http://107.150.60.122/live/bjwshd.m3u8",
@@ -1900,6 +1890,16 @@
     "origin": "manual"
   },
   {
+    "key": "playkankanliveco_e4bf",
+    "name": "嘉峪关综合",
+    "url": "http://play.kankanlive.com/live/1720583434627241.m3u8",
+    "group": "☘️甘肃频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "10715060122_f957",
     "name": "四川卫视",
     "url": "http://107.150.60.122/live/scwshd.m3u8",
@@ -2064,6 +2064,16 @@
     "name": "天津卫视",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
     "group": "📡卫视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "playkankanliveco_233a",
+    "name": "天祝综合",
+    "url": "https://play.kankanlive.com/live/1656487214793905.m3u8",
+    "group": "☘️甘肃频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
@@ -3100,6 +3110,16 @@
     "origin": "manual"
   },
   {
+    "key": "playkankanliveco_5697",
+    "name": "永昌综合",
+    "url": "https://play.kankanlive.com/live/1652755738635915.m3u8",
+    "group": "☘️甘肃频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "59175226142_6d76",
     "name": "江夏新闻综合",
     "url": "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd",
@@ -3570,6 +3590,16 @@
     "origin": "manual"
   },
   {
+    "key": "playkankanliveco_182c",
+    "name": "渭源新闻",
+    "url": "http://play.kankanlive.com/live/1720408280309109.m3u8",
+    "group": "☘️甘肃频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "10715060122_c539",
     "name": "湖北卫视",
     "url": "http://107.150.60.122/live/hbwshd.m3u8",
@@ -3890,6 +3920,16 @@
     "origin": "manual"
   },
   {
+    "key": "playkankanliveco_299e",
+    "name": "白银综合",
+    "url": "http://play.kankanlive.com/live/1720408089419110.m3u8",
+    "group": "☘️甘肃频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "livemetshoptop_1261",
     "name": "知否知否",
     "url": "https://live.metshop.top/yy/21881901",
@@ -3964,6 +4004,16 @@
     "name": "福建经济",
     "url": "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8",
     "group": "☘️福建频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "playkankanliveco_8d36",
+    "name": "秦安综合",
+    "url": "https://play.kankanlive.com/live/1659926941626981.m3u8",
+    "group": "☘️甘肃频道",
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from guovin-iptv-ipv4",
@@ -4157,6 +4207,16 @@
     "logo": "",
     "added_at": "2026-11-27",
     "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "playkankanliveco_3618",
+    "name": "西峰综合",
+    "url": "https://play.kankanlive.com/live/1683944827526991.m3u8",
+    "group": "☘️甘肃频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
     "origin": "manual"
   },
   {
@@ -5053,16 +5113,6 @@
     "key": "cdn8163189xyz_9e12",
     "name": "龙华洋片",
     "url": "https://cdn8.163189.xyz/live/lhyp/stream.m3u8",
-    "group": "港澳台频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
-    "key": "cdn8163189xyz_8eba",
-    "name": "龙华电影",
-    "url": "https://cdn8.163189.xyz/live/lhdy/stream.m3u8",
     "group": "港澳台频道",
     "logo": "",
     "added_at": "2026-11-27",
