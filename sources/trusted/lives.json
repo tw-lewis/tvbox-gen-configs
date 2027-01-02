@@ -230,16 +230,6 @@
     "origin": "manual"
   },
   {
-    "key": "BloombergAsia_30d2",
-    "name": "Bloomberg Asia",
-    "url": "https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8",
-    "group": "国际频道",
-    "logo": "",
-    "added_at": "2026-11-27",
-    "note": "from suxuang-myiptv-ipv4",
-    "origin": "manual"
-  },
-  {
     "key": "CBCNews_5072",
     "name": "CBC News",
     "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276",
@@ -263,6 +253,16 @@
     "key": "CCTV1_be04",
     "name": "CCTV-1",
     "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "CCTV1_c9db",
+    "name": "CCTV-1",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
     "group": "📺央视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -363,6 +363,16 @@
     "key": "CCTV12_b664",
     "name": "CCTV-12",
     "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "CCTV13_0799",
+    "name": "CCTV-13",
+    "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009",
     "group": "📺央视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -713,6 +723,16 @@
     "key": "CCTV9_a8f6",
     "name": "CCTV-9",
     "url": "http://107.150.60.122/live/cctv9hd.m3u8",
+    "group": "📺央视频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "CCTV9_abdb",
+    "name": "CCTV-9",
+    "url": "http://192.151.150.154/live/cctv9hd.m3u8",
     "group": "📺央视频道",
     "logo": "",
     "added_at": "2026-11-27",
@@ -4680,9 +4700,29 @@
     "origin": "manual"
   },
   {
+    "key": "livejinchuanrmtc_6b92",
+    "name": "金川乡村",
+    "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd",
+    "group": "☘️四川频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from suxuang-myiptv-ipv4",
+    "origin": "manual"
+  },
+  {
     "key": "1392031809_3a0b",
     "name": "金川新闻综合",
     "url": "http://139.203.180.9:90/live/zhxw.m3u8",
+    "group": "☘️四川频道",
+    "logo": "",
+    "added_at": "2026-11-27",
+    "note": "from guovin-iptv-ipv4",
+    "origin": "manual"
+  },
+  {
+    "key": "livejinchuanrmtc_fff1",
+    "name": "金川新闻综合",
+    "url": "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd",
     "group": "☘️四川频道",
     "logo": "",
     "added_at": "2026-11-27",
